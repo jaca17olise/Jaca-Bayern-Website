@@ -9,9 +9,9 @@
     "competitions": "BL1,CL",
     "first": "2026-08-28",
     "last": "2027-05-22",
-    "played": 19,
-    "wins": 7,
-    "draws": 30,
+    "played": 20,
+    "wins": 8,
+    "draws": 29,
     "losses": 3
   },
   "matches": [
@@ -174,7 +174,7 @@
       "matchday": 1,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-18T15:20:22Z",
+      "lastUpdated": "2026-12-18T20:20:20Z",
       "homeTeam": {
         "id": 5,
         "name": "FC Bayern München",
@@ -438,7 +438,7 @@
       "matchday": 2,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-18T15:20:22Z",
+      "lastUpdated": "2026-12-18T20:20:20Z",
       "homeTeam": {
         "id": 5720,
         "name": "Viking FK",
@@ -570,7 +570,7 @@
       "matchday": 3,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-18T15:20:22Z",
+      "lastUpdated": "2026-12-18T20:20:20Z",
       "homeTeam": {
         "id": 5,
         "name": "FC Bayern München",
@@ -768,7 +768,7 @@
       "matchday": 4,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-18T15:20:22Z",
+      "lastUpdated": "2026-12-18T20:20:20Z",
       "homeTeam": {
         "id": 78,
         "name": "Club Atlético de Madrid",
@@ -966,7 +966,7 @@
       "matchday": 5,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-18T15:20:22Z",
+      "lastUpdated": "2026-12-18T20:20:20Z",
       "homeTeam": {
         "id": 521,
         "name": "Lille OSC",
@@ -1164,7 +1164,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-18T15:20:22Z",
+      "lastUpdated": "2026-12-18T20:20:20Z",
       "homeTeam": {
         "id": 5,
         "name": "FC Bayern München",
@@ -1292,11 +1292,11 @@
       },
       "id": 565894,
       "utcDate": "2026-12-18T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-18T15:20:22Z",
+      "lastUpdated": "2026-12-18T22:22:48Z",
       "homeTeam": {
         "id": 5,
         "name": "FC Bayern München",
@@ -1312,21 +1312,28 @@
         "crest": "https://crests.football-data.org/12.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 57527,
+          "name": "Timo Gerach",
+          "type": "REFEREE",
+          "nationality": "Germany"
+        }
+      ]
     },
     {
       "area": {
@@ -1532,7 +1539,7 @@
       "matchday": 7,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-18T15:20:22Z",
+      "lastUpdated": "2026-12-18T20:20:20Z",
       "homeTeam": {
         "id": 66,
         "name": "Manchester United FC",
@@ -1650,7 +1657,7 @@
       "matchday": 8,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-18T15:20:22Z",
+      "lastUpdated": "2026-12-18T20:20:20Z",
       "homeTeam": {
         "id": 5,
         "name": "FC Bayern München",
